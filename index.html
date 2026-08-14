@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Celly ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap');
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fffdf8;color:#493c3c;font-family:Inter,system-ui,sans-serif}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"♡";position:absolute;font-size:180px;color:#f2d7d7;opacity:.38}
+.hero:before{top:-35px;left:-25px;transform:rotate(-18deg)}
+.hero:after{bottom:-55px;right:-20px;transform:rotate(18deg)}
+.card{max-width:720px;position:relative;z-index:1}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;font-size:12px;color:#9b7777}
+h1,h2{font-family:"DM Serif Display",serif;font-weight:400}
+h1{font-weight:400}
+.front-title{font-size:clamp(42px,8vw,72px);line-height:1.05;margin:18px 0 12px}
+.subtitle{font-size:18px;color:#806d6d}
+button{border:0;border-radius:999px;padding:15px 26px;background:#493c3c;color:white;font-size:15px;cursor:pointer;margin-top:24px;box-shadow:0 10px 25px #493c3c22}
+section{max-width:820px;margin:0 auto;padding:80px 24px}
+.letter{background:#fff;border-radius:24px;padding:clamp(28px,6vw,58px);box-shadow:0 18px 50px #493c3c12}
+h2{font-size:40px;margin-top:0}
+p{line-height:1.9;font-size:16px;margin:0 0 22px}
+.bouquet-wrap{text-align:center;margin:0 auto 35px}
+.bouquet{width:min(100%,560px);height:auto;display:block;margin:0 auto}
+.signature{text-align:right;margin-top:48px;font-family:"DM Serif Display",serif;font-size:20px;line-height:1.5;color:#493c3c}.signature span{font-size:23px}
+.reveal{opacity:0;transform:translateY(20px);transition:1s ease}
+.reveal.show{opacity:1;transform:none}
+.heart{position:fixed;pointer-events:none;animation:float 3s ease-out forwards;font-size:20px;z-index:10}
+@keyframes float{to{transform:translateY(-180px) scale(1.5);opacity:0}}
+@media(max-width:600px){
+  section{padding:55px 16px}
+  .letter{padding:26px 22px}
+  p{font-size:15px;line-height:1.85}
+}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="card">
+    <h1 class="front-title">A letter for Celly ♡</h1>
+    <button onclick="openLetter()">Open your letter</button>
+  </div>
+</div>
+
+<section id="letterSection">
+<div class="letter reveal">
+  <div class="bouquet-wrap">
+    <img class="bouquet" src="bouquet.png" alt="A bouquet made for Celly">
+  </div>
+
+  <h2>My sweetest Celly,</h2>
+
+  <p>Today marks exactly 1.5 years of us being together sayang. Throughout this incredible journey together with you, I experienced many moments that I will forever remember in my heart. Although we did have some bad times together recently, it will never ever take away the quality of the beautiful memories we created together. Through all the ups and downs we had together, I hope we can continue to learn from each other and grow together.</p>
+
+  <p>I hope that no matter how difficult things get, we will always remember why we chose each other. I know recently it hasn't been the best for us but still I love you through and through celly, and I hope you love me tooooo. I promise to always keep trying my best to treat you more than what you expect or want from me and this is just a little bit of that.</p>
+
+  <p>I hope you like these flowers that I picked for you sel, I have also created them in real life so you can put them in your pottery bowl, but they're not real flowers. I knoww i know this is like a cheaky way of kinda saying im broke cuz like I'm not buying you real flowers so instead this is a creative way I'm taking to give you what you love unconditionally sayang, because I love you unconditionally.</p>
+
+  <p>This is the start of our long distance journey sayang and of course there will always be difficult times. There will be days where I wish I could just book a ticket and fly to melbourne langsung to be beside you and give you a big long hug. There will probably be moments where we miss eo just a little bit too much, but I really do hope this distance never make us forget how close we truly are by heart.</p>
+
+  <p>Celly I'm really really sorry that recently I have just been very mean to you from the way I acted and the things I did. I know it probably made you feel hurt and disappointed and even confused whether or not I even care about you or love you. I'm not going to make excuses for how I have been acting and I know that regardless of how I am I should still be able to treat you properly. Saying sorry doesn't immediately fix everything, but I truly want you to know that I know where I have done wrong and I will do better celly.</p>
+
+  <p>I lovie youu so much celly sweetie, I don't want our relationship to be filled with difficult times aja, remember what I said cellyy, yang I said let's make our bad times a moment we look back at and say we went through that together and we became even stronger. I will always choose you sayang and I will keep learning to know how to treat you better and keep growing as a partner for you and as an individual togetherr.</p>
+
+  <p>Cheers to our 1.5 years or 18 months sayanggg. Let's enjoy this relationship forever and ever okiee. I lovie you soooo very much celly, much more than this letter can explain, so I will try to do that from my actions okay muahh❤️</p>
+
+  <div class="signature">Sincerely,<br><span>your lovely Tingy</span></div>
+</div>
+</section>
+
+
+
+<script>
+function openLetter(){
+  const s=document.getElementById('letterSection');
+  s.style.display='block';
+  setTimeout(()=>document.querySelector('.reveal').classList.add('show'),50);
+  s.scrollIntoView({behavior:'smooth'});
+  for(let i=0;i<12;i++){
+    const h=document.createElement('div');
+    h.className='heart';
+    h.textContent='♡';
+    h.style.left=(45+Math.random()*10)+'vw';
+    h.style.top='65vh';
+    h.style.animationDelay=(Math.random()*.5)+'s';
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),3500);
+  }
+}
+</script>
+</body>
+</html>
